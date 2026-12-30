@@ -1,0 +1,85 @@
+/* Bleu nuit + orange, comme le logo Fanou */
+.root {
+    -nuit: #14203A; -nuit-clair: #22345A; -orange: #E8740C; -encre: #1C2538; -gris: #5D6880; -trait: #D9DEE8; -fond: #F3F5F9;
+    -fx-accent: #2F5FA8; -fx-focus-color: #E8740C; -fx-faint-focus-color: transparent;
+    -fx-font-size: 14px; -fx-background-color: -fond; -fx-base: #EEF1F6; -fx-text-background-color: -encre;
+}
+.titre { -fx-font-size: 21px; -fx-font-weight: bold; }
+.gras, .etiquette { -fx-font-weight: bold; }
+.discret { -fx-text-fill: -gris; -fx-font-size: 12.5px; }
+.erreur { -fx-text-fill: #A3260F; }
+.mono { -fx-font-family: "monospace"; -fx-font-size: 12px; }
+
+.button, .menu-button, .combo-box { -fx-background-radius: 6; -fx-border-radius: 6; -fx-background-insets: 0; -fx-background-color: white; -fx-border-color: #C6CDDB; }
+.button { -fx-padding: 7 13; -fx-cursor: hand; }
+.button:hover, .menu-button:hover, .combo-box:hover { -fx-background-color: #E6EBF4; }
+.button:focused, .menu-button:focused, .combo-box:focused { -fx-border-color: -orange; }
+.button.principal { -fx-text-fill: white; -fx-font-weight: bold; -fx-background-color: #C95F00; -fx-border-color: #C95F00; }
+.button.principal:hover { -fx-background-color: #A94F00; }
+.button.principal:focused { -fx-border-color: -nuit; }
+.button.danger { -fx-text-fill: #A3260F; -fx-border-color: #D9A79E; }
+.button.alerte { -fx-background-color: #FFE9D2; -fx-border-color: -orange; -fx-font-weight: bold; }
+.button.discret-bouton { -fx-background-color: transparent; -fx-border-color: transparent; -fx-text-fill: -gris; }
+.button.discret-bouton:hover { -fx-background-color: #E6EBF4; }
+.text-field, .text-area { -fx-background-radius: 6; -fx-border-radius: 6; -fx-background-insets: 0; -fx-border-color: #C6CDDB; -fx-background-color: white; }
+.text-field:focused, .text-area:focused { -fx-border-color: -orange; }
+.text-area .content { -fx-background-color: white; -fx-background-radius: 6; }
+.text-area .scroll-pane, .text-area .viewport { -fx-background-color: transparent; }
+
+.connexion { -fx-background-color: -nuit; }
+.carte-connexion { -fx-background-color: white; -fx-background-radius: 12; -fx-padding: 28; }
+
+/* Barre des projets */
+.barre { -fx-background-color: -nuit; -fx-padding: 16; }
+.barre .marque { -fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold; }
+.barre .discret { -fx-text-fill: #AEBAD2; }
+.barre .menu-button { -fx-background-color: -nuit-clair; -fx-border-color: transparent; }
+.barre .menu-button > .label { -fx-text-fill: white; }
+.barre .menu-button > .arrow-button { -fx-padding: 0; }
+.barre .menu-button > .arrow-button > .arrow { -fx-padding: 0; }
+.barre .list-view { -fx-background-color: transparent; -fx-border-width: 0; }
+.barre .list-cell { -fx-background-color: transparent; -fx-background-radius: 7; -fx-padding: 8 10; }
+.barre .list-cell .label.gras { -fx-text-fill: white; }
+.barre .list-cell:filled:hover { -fx-background-color: #1C2C4E; }
+.barre .list-cell:filled:selected { -fx-background-color: #2F4678; }
+.invitations { -fx-background-color: #FFE9D2; -fx-font-weight: bold; }
+
+.entete { -fx-padding: 16 20 12 20; }
+.etat { -fx-padding: 7 16; -fx-background-color: white; -fx-border-color: -trait transparent transparent transparent; }
+.panneau { -fx-padding: 14; -fx-background-color: -fond; }
+.bandeau { -fx-background-color: #FFE9D2; -fx-padding: 12 16; -fx-border-color: -orange transparent; }
+
+.tab-pane > .tab-header-area { -fx-padding: 0 14 0 14; }
+.tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: transparent; -fx-border-color: transparent transparent -trait transparent; }
+.tab { -fx-background-color: transparent; -fx-padding: 8 12; -fx-border-color: transparent; -fx-border-width: 0 0 3 0; -fx-background-insets: 0; }
+.tab:selected { -fx-border-color: transparent transparent -orange transparent; }
+.tab:selected .tab-label { -fx-font-weight: bold; }
+.tab:selected .focus-indicator { -fx-border-color: transparent; }
+
+.list-view { -fx-background-color: white; -fx-border-color: -trait; -fx-background-insets: 0; -fx-border-radius: 6; -fx-background-radius: 6; }
+.list-cell { -fx-padding: 7 10; -fx-background-color: transparent; -fx-text-fill: -encre; }
+.list-cell:filled:hover { -fx-background-color: #EEF2F9; }
+.list-cell:filled:selected { -fx-background-color: #DCE6F6; }
+.split-pane { -fx-background-color: -fond; -fx-padding: 0; -fx-background-insets: 0; }
+.split-pane > .split-pane-divider { -fx-background-color: transparent; -fx-padding: 0 3; }
+
+.diff { -fx-font-family: "monospace"; -fx-font-size: 12.5px; }
+.diff .list-cell { -fx-padding: 1 10; }
+.diff .list-cell.ajout { -fx-background-color: #E3F5E6; }
+.diff .list-cell.retrait { -fx-background-color: #FCE6E3; }
+.diff .list-cell.repere { -fx-text-fill: -gris; }
+
+.pastille { -fx-background-radius: 9; -fx-padding: 1 8; -fx-font-size: 11.5px; }
+.pastille.vert { -fx-background-color: #D5F0DA; -fx-text-fill: #14562A; }
+.pastille.bleu { -fx-background-color: #DAE6F9; -fx-text-fill: #1E4480; }
+.pastille.gris { -fx-background-color: #E5E8EE; -fx-text-fill: #4A5468; }
+.pastille.rouge { -fx-background-color: #FAD9D3; -fx-text-fill: #8E1F0B; }
+.pastille.orange { -fx-background-color: #FFE0BF; -fx-text-fill: #7A3B00; }
+.pastille.clair { -fx-background-color: #35507F; -fx-text-fill: white; }
+
+.depot-zip { -fx-background-color: white; -fx-border-color: #9FB0CF; -fx-border-style: segments(7, 5); -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 18; }
+.cartes { -fx-background-color: #E8ECF3; }
+.cartes .list-cell, .cartes .list-cell:filled:hover, .cartes .list-cell:filled:selected { -fx-background-color: transparent; -fx-padding: 5 7; }
+.cartes .carte { -fx-background-color: white; -fx-background-radius: 7; -fx-padding: 10; -fx-border-color: -trait; -fx-border-radius: 7; }
+.cartes .list-cell:filled:selected .carte { -fx-border-color: -orange; }
+.combo-box > .list-cell, .combo-box > .list-cell:filled:selected, .combo-box > .list-cell:filled:hover { -fx-background-color: transparent; -fx-padding: 6 4 6 10; }
